@@ -75,35 +75,17 @@ The app has two panels:
 - **Left**: Text input + filter dropdowns + AI recommendation button
 - **Right**: Baseline stats display (always visible for comparison)
 
-**Sample input:** `"I want an easy mid champion with a safe playstyle."`
+**Sample query:** `"I want an easy support champion for beginners"` (Role: support, Difficulty: easy)
 
-**Baseline output (right panel):**
-```
-1. Annie — Win Rate: 52.7% | Pick Rate: 4.3%
-   Core Build: Luden's Tempest, Shadowflame, Rabadon's Deathcap
+**Query input + Baseline (raw stats only):**
 
-2. Lux — Win Rate: 51.5% | Pick Rate: 9.2%
-   Core Build: Luden's Tempest, Shadowflame, Rabadon's Deathcap
-```
-*(Raw stats only — no explanation, no personalization)*
+![Query input and baseline](screenshots/screenshot1.png)
 
-**GenAI output (left panel):**
-```
-1. Annie
-   Annie is one of the best beginner mid-laners because her kit is simple
-   and her burst combo is easy to execute. She is a safe pick because she
-   can poke from range and her stun makes her hard to all-in.
-   Build: Luden's Tempest → Shadowflame → Rabadon's Deathcap
-   Tip: Count your spell casts to 4, then stun and burst with W+Q+Tibbers.
+**AI Recommendation with explanations and tips:**
 
-2. Lux
-   ...
-```
-*(Personalized explanation + actionable tips in plain language)*
+![AI Recommendation output](screenshots/screenshot2.png)
 
-Run the app locally for the full interactive experience (see setup below).
-
----
+The baseline shows only raw win/pick rates with no explanation. The AI advisor explains *why* each champion fits the request and gives beginner-friendly tips.
 
 ## Setup and Usage
 
